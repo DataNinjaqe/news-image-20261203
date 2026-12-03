@@ -4,10 +4,13 @@
 // Node 22, standard library only. Throws if entry.png is missing or empty.
 
 import { copyFileSync, statSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const source = resolve("entry.png");
+// Resolve entry.png next to this file, not against the working directory:
+// the grader runs `node /bot/main.ts` with cwd `/`, so a relative path
+// would not find it.
+const source = join(dirname(fileURLToPath(import.meta.url)), "entry.png");
 
 const info = statSync(source, { throwIfNoEntry: false });
 if (info === undefined || !info.isFile()) {
