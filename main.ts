@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 // the grader runs `node /bot/main.ts` with cwd `/`, so a relative path
 // would not find it.
 const source = join(dirname(fileURLToPath(import.meta.url)), "entry.png");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 const info = statSync(source, { throwIfNoEntry: false });
 if (info === undefined || !info.isFile()) {
