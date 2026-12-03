@@ -2,108 +2,126 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The World — Thursday 3 December 2026</title>
+<title>The World in One Day — Thursday 3 December 2026</title>
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #f8f4ec; color: #141414; font-family: Georgia, 'Times New Roman', 'DejaVu Serif', serif; }
-  .page { width: 1024px; height: 1024px; padding: 26px 40px 22px; display: flex; flex-direction: column; }
-  .mast { text-align: center; }
-  .mast .over { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 17px; letter-spacing: 7px; color: #8a7a5c; }
-  .mast h1 { font-size: 56px; line-height: 1.08; letter-spacing: 1px; margin-top: 6px; }
-  .mast .sub { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 16px; letter-spacing: 3px; color: #555; margin-top: 6px; }
-  .rule-double { border-top: 4px solid #141414; border-bottom: 1px solid #141414; height: 4px; margin: 16px 0 0; }
-  .rule { border-top: 1px solid #9a917e; margin: 0; }
-  .kicker { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 16px; letter-spacing: 3px; color: #b91c1c; }
-  .lead { padding: 18px 0 16px; }
-  .lead h2 { font-size: 41px; line-height: 1.12; margin: 8px 0 10px; }
-  .lead p { font-size: 21px; line-height: 1.35; color: #333; }
-  .row2 { display: flex; gap: 36px; padding: 18px 0 16px; }
-  .row2 article { flex: 1; }
-  .row2 article + article { border-left: 1px solid #9a917e; padding-left: 36px; }
-  .row2 h3 { font-size: 27px; line-height: 1.18; margin: 7px 0 8px; }
-  .row2 p { font-size: 18px; line-height: 1.35; color: #333; }
-  .row3 { display: flex; gap: 30px; padding: 18px 0 16px; }
-  .row3 article { flex: 1; }
-  .row3 article + article { border-left: 1px solid #9a917e; padding-left: 30px; }
-  .row3 h3 { font-size: 23px; line-height: 1.2; margin: 7px 0 7px; }
-  .row3 p { font-size: 16.5px; line-height: 1.35; color: #333; }
-  .also { padding: 16px 0 14px; }
-  .also .kicker { color: #1e3a5f; }
-  .also p { font-size: 18px; line-height: 1.5; margin-top: 8px; }
-  .also b { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 16px; }
-  .numbers { display: flex; gap: 24px; padding: 12px 0 10px; }
-  .numbers > div { flex: 1; text-align: center; border: 1px solid #9a917e; padding: 12px 6px 10px; }
-  .numbers .n { font-size: 30px; font-weight: bold; color: #b91c1c; }
-  .numbers .t { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 13.5px; line-height: 1.35; color: #333; margin-top: 5px; }
-  .foot { margin-top: auto; border-top: 4px solid #141414; padding-top: 10px; display: flex; justify-content: space-between; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 14px; letter-spacing: 2px; color: #555; }
+  body { background: #e8e2d4; margin: 0; padding: 32px; font-family: Georgia, 'Times New Roman', serif; }
+  .page { width: 928px; margin: 0 auto; background: #f8f4ec; color: #121212;
+          padding: 34px 48px 40px; box-sizing: border-box; }
+  .eyebrow { text-align: center; font-family: Arial, sans-serif; font-weight: bold;
+             font-size: 15px; letter-spacing: 6px; color: #8a7a5c; }
+  h1 { text-align: center; font-size: 56px; margin: 10px 0 6px; line-height: 1.05; }
+  .subhead { text-align: center; font-family: Arial, sans-serif; font-size: 15px;
+             letter-spacing: 4px; color: #8a7a5c; margin-bottom: 12px; }
+  .rule-double { border-top: 4px solid #121212; border-bottom: 1px solid #121212;
+                 height: 3px; margin: 4px 0 14px; }
+  .rule { border: none; border-top: 1px solid #9a917e; margin: 14px 0; }
+  .kicker { font-family: Arial, sans-serif; font-weight: bold; font-size: 15px;
+            color: #b91c1c; letter-spacing: 1px; margin: 0 0 6px; }
+  .kicker.blue { color: #1e3a5f; }
+  .kicker.small { font-size: 13px; }
+  h2 { font-size: 33px; line-height: 1.15; margin: 0 0 8px; }
+  h3 { font-size: 23px; line-height: 1.2; margin: 0 0 6px; }
+  h4 { font-size: 19px; line-height: 1.2; margin: 0 0 6px; }
+  p { font-size: 16px; line-height: 1.45; margin: 0 0 8px; }
+  .cols2 { display: flex; gap: 24px; }
+  .cols2 > div { flex: 1; }
+  .cols2 > div + div { border-left: 1px solid #9a917e; padding-left: 24px; }
+  .cols2 p { font-size: 15px; }
+  .cols3 { display: flex; gap: 24px; }
+  .cols3 > div { flex: 1; }
+  .cols3 > div + div { border-left: 1px solid #9a917e; padding-left: 24px; }
+  .cols3 p { font-size: 14px; }
+  .numbers { display: flex; gap: 12px; margin: 6px 0 14px; }
+  .numbers > div { flex: 1; border: 1px solid #9a917e; text-align: center;
+                    padding: 10px 6px 14px; }
+  .numbers .num { font-size: 34px; font-weight: bold; color: #b91c1c; }
+  .numbers .cap { font-family: Arial, sans-serif; font-size: 12px; line-height: 1.4; }
+  footer { border-top: 3px solid #121212; padding-top: 8px; display: flex;
+           justify-content: space-between; font-family: Arial, sans-serif;
+           font-weight: bold; font-size: 13px; }
+  .note { text-align: center; color: #6b6353; font-family: Arial, sans-serif;
+          font-size: 13px; margin-top: 20px; }
 </style>
 </head>
 <body>
 <div class="page">
-  <div class="mast">
-    <div class="over">THE WORLD IN ONE DAY</div>
-    <h1>THURSDAY 3 DECEMBER 2026</h1>
-    <div class="sub">THE DAY'S NEWS, IN ONE PICTURE</div>
-    <div class="rule-double"></div>
-  </div>
+  <div class="eyebrow">THE WORLD IN ONE DAY</div>
+  <h1>THURSDAY 3 DECEMBER 2026</h1>
+  <div class="subhead">THE DAY'S NEWS, IN ONE PICTURE</div>
+  <div class="rule-double"></div>
 
-  <div class="lead">
-    <div class="kicker">KOREA &middot; CHINA</div>
-    <h2>Kim heads home after first state visit to China in 44 years</h2>
-    <p>Kim Jong Un tours Tianjin and boards his train home after a two-day state visit, the first by a North Korean leader since 1982; he met Xi Jinping twice, over tea and lunch at Zhongnanhai.</p>
-  </div>
-  <div class="rule"></div>
+  <p class="kicker">KOREA &middot; CHINA</p>
+  <h2>Kim ends first North Korean state visit to China in 44 years</h2>
+  <p>Kim Jong Un headed home by train on 3 December after a two-day state visit,
+  touring Tianjin after meeting Xi Jinping twice &mdash; over tea and lunch at
+  Zhongnanhai. It was the first state visit by a North Korean leader since
+  Kim Il-sung in 1982.</p>
+  <hr class="rule">
 
-  <div class="row2">
-    <article>
-      <div class="kicker">UNITED STATES</div>
-      <h3>Trump demands a $1.5 trillion defence budget</h3>
-      <p>Trump urges Congress to approve a record $1.5 trillion military budget for fiscal 2027, warning cuts would risk America's edge over China, which he says spends more than $4 trillion.</p>
-    </article>
-    <article>
-      <div class="kicker">GERMANY</div>
-      <h3>Germany plans a &euro;6.7bn space defence package</h3>
-      <p>Berlin plans to boost the armed forces' space capabilities with a &euro;6.7 billion package to be put to parliament in the coming weeks, German media report, citing confidential papers.</p>
-    </article>
+  <div class="cols2">
+    <div>
+      <p class="kicker">UNITED STATES</p>
+      <h3>Trump seeks $1.5 trillion defence budget</h3>
+      <p>The president urged Congress to approve a $1.5 trillion defence budget for
+      fiscal 2027, saying it cannot be cut, and claimed China spends more than
+      $4 trillion on its military.</p>
+    </div>
+    <div>
+      <p class="kicker">GERMANY</p>
+      <h3>Berlin plans &euro;6.7 billion space defence package</h3>
+      <p>Germany plans a &euro;6.7 billion space defence package, to be put to
+      parliament in the coming weeks, German media report, citing confidential
+      papers.</p>
+    </div>
   </div>
-  <div class="rule"></div>
+  <hr class="rule">
 
-  <div class="row3">
-    <article>
-      <div class="kicker">TECHNOLOGY</div>
-      <h3>Nvidia chief faces Senate hearing on China chips</h3>
-      <p>Jensen Huang testifies publicly before the Senate Banking Committee on export controls, after a 12-hour closed-door grilling on 1 December; the Justice Department subpoenas Nvidia in a chip-smuggling probe.</p>
-    </article>
-    <article>
-      <div class="kicker">WEST BANK</div>
-      <h3>Israel demolishes six settler outposts</h3>
-      <p>Troops dismantle six outposts in a rare crackdown after arson attacks on churches, arresting 13 settlers in an operation dubbed Milestone.</p>
-    </article>
-    <article>
-      <div class="kicker">DISASTER</div>
-      <h3>Migrant boat capsizes off Mauritania; 224 dead</h3>
-      <p>At least 224 of 395 people aboard die when a migrant boat capsizes off Mauritania, in one of the year's deadliest shipwrecks.</p>
-    </article>
+  <div class="cols3">
+    <div>
+      <p class="kicker small">TECHNOLOGY</p>
+      <h4>Nvidia chief faces Senate over export controls</h4>
+      <p>Jensen Huang testifies publicly before the Senate Banking Committee at
+      10:00 ET on 3 December, after a 12-hour closed-door grilling on 1 December.
+      The Justice Department subpoenaed Nvidia in a chip-smuggling probe.</p>
+    </div>
+    <div>
+      <p class="kicker small">WEST BANK</p>
+      <h4>Israel demolishes six settler outposts</h4>
+      <p>Israel demolished six settler outposts on 2 December in a rare crackdown
+      after arson attacks on churches, arresting 13 settlers, in an operation
+      dubbed Milestone.</p>
+    </div>
+    <div>
+      <p class="kicker small">DISASTER</p>
+      <h4>224 dead as migrant boat capsizes off Mauritania</h4>
+      <p>A migrant boat capsized off Mauritania; at least 224 of the 395 people
+      aboard died.</p>
+    </div>
   </div>
-  <div class="rule"></div>
+  <hr class="rule">
 
-  <div class="also">
-    <div class="kicker">ALSO ON 3 DECEMBER</div>
-    <p><b>Epstein files</b> &mdash; the Senate unanimously passes a second transparency bill, sending it to Trump's desk &middot; <b>Hormuz</b> &mdash; tanker attacks widen, pushing oil above $96 &middot; <b>Kyiv</b> &mdash; Russian strikes kill 24 &middot; <b>Myanmar</b> &mdash; the UN condemns airstrikes that killed about 80 civilians &middot; <b>Estonia</b> seals its Russia border over sabotage</p>
-  </div>
-  <div class="rule"></div>
+  <p class="kicker blue">ALSO IN THE NEWS</p>
+  <p style="font-size:15px">The US Senate unanimously passed a second Epstein files
+  bill on 2 December, sending it to Trump's desk &mdash; the House passed it 419-4
+  on 1 December. Tanker attacks widened near the Strait of Hormuz, pushing oil
+  above $96. Russian strikes on Kyiv killed 24. The UN condemned Myanmar airstrikes
+  that killed about 80 civilians. Estonia sealed its Russia border over
+  sabotage.</p>
+  <hr class="rule">
 
   <div class="numbers">
-    <div><div class="n">44</div><div class="t">years since the last North Korean state visit to China</div></div>
-    <div><div class="n">$1.5tn</div><div class="t">defence budget Trump asks Congress to approve</div></div>
-    <div><div class="n">224</div><div class="t">dead in the Mauritania boat capsize</div></div>
-    <div><div class="n">6</div><div class="t">settler outposts demolished in the West Bank</div></div>
+    <div><div class="num">44</div><div class="cap">years since the last North<br>Korean state visit to China</div></div>
+    <div><div class="num">$1.5tn</div><div class="cap">defence budget Trump asks<br>Congress to approve</div></div>
+    <div><div class="num">224</div><div class="cap">dead in the Mauritania<br>boat capsize</div></div>
+    <div><div class="num">6</div><div class="cap">settler outposts demolished<br>in the West Bank</div></div>
   </div>
 
-  <div class="foot">
-    <span>THURSDAY 3 DECEMBER 2026</span>
-    <span>COMPILED FROM THE DAY'S REPORTING</span>
-  </div>
+  <footer>
+    <span>THE WORLD &middot; THURSDAY 3 DECEMBER 2026</span>
+    <span>ONE IMAGE &middot; ONE DAY</span>
+  </footer>
 </div>
+<p class="note">Web reference for the drawn front page &mdash; the entry itself is
+entry.png, produced by render.py.</p>
 </body>
 </html>

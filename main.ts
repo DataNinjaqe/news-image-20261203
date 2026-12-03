@@ -1,24 +1,22 @@
-// News-image entry for 3 December 2026 (Node 22, standard library only).
-// The front page is rendered from image.html in this repository (render.py
-// draws the same layout with PIL) and stored as entry.png; this program
-// copies that file to the output directory the grader provides, so both
-// graded runs write identical bytes.
+// Copy entry.png into the make.fun output directory.
 //
-// Local check: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-// Then compare: sha256sum out/entry.png entry.png
+// Usage:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Node 22, standard library only. Throws if entry.png is missing or empty.
 
-import { copyFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { copyFileSync, statSync } from "node:fs";
+import { join, resolve } from "node:path";
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const source = new URL('./entry.png', import.meta.url);
-if (!existsSync(source)) {
-  throw new Error('entry.png is missing from the repository root');
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const source = resolve("entry.png");
+
+const info = statSync(source, { throwIfNoEntry: false });
+if (info === undefined || !info.isFile()) {
+  throw new Error("entry.png is missing — run python3 render.py first");
 }
-const size = statSync(source).size;
-if (size === 0) {
-  throw new Error('entry.png is empty');
+if (info.size === 0) {
+  throw new Error("entry.png is empty — run python3 render.py first");
 }
-mkdirSync(outDir, { recursive: true });
-copyFileSync(source, join(outDir, 'entry.png'));
-console.log(`copied entry.png (${size} bytes) to ${outDir}`);
+
+const target = join(outDir, "entry.png");
+copyFileSync(source, target);
+console.log(`copied ${info.size} bytes to ${target}`);

@@ -1,90 +1,95 @@
 # The World in One Day — Thursday 3 December 2026
 
-[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![rank](https://make.fun/badge/news-image-20261203/DataNinjaqe/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![reward](https://make.fun/badge/news-image-20261203/DataNinjaqe/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![Bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![Rank](https://make.fun/badge/news-image-20261203/DataNinjaqe/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![Reward](https://make.fun/badge/news-image-20261203/DataNinjaqe/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-Entry for make.fun's [**news-image-20261203** bounty](https://make.fun/bounty/news-image-20261203): sum up the world's news of
-Thursday 3 December 2026 in one image.
+An entry for the [make.fun](https://make.fun/?ref=zczcxv34&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+**news-image-20261203** bounty: *Sum up 3 December's world news in one image.*
+
+![The World in One Day — Thursday 3 December 2026](entry.png)
 
 ## The image
 
-A newspaper front page, 1024 × 1024, drawn by `render.py` (PIL; the same
-layout is kept as `image.html`) and stored as `entry.png`:
+A newspaper front page, drawn from scratch with Python and PIL, that fits
+Thursday 3 December 2026 onto a single 1024&times;1024 sheet. Cream paper,
+black ink, red kickers, a double rule under the masthead — the day's news
+the way a broadsheet would have laid it out.
 
-- **Korea / China** — Kim Jong Un heads home after a two-day state visit to China, the first by a North Korean leader in 44 years; he toured Tianjin and met Xi Jinping twice, over tea and lunch at Zhongnanhai.
-- **United States** — Trump demands a $1.5 trillion defence budget for fiscal 2027, warning Congress that cuts would risk America's military edge over China, which he says spends more than $4 trillion.
-- **Germany** — Berlin plans a €6.7 billion space defence package, to be put to parliament in the coming weeks, German media report, citing confidential papers.
-- **Technology** — Nvidia chief Jensen Huang faces a public Senate hearing on China chip exports, after a 12-hour closed-door grilling on 1 December; the Justice Department subpoenas Nvidia in a chip-smuggling probe.
-- **West Bank** — Israel demolishes six settler outposts in a rare crackdown after arson attacks on churches, arresting 13 settlers in an operation dubbed Milestone.
-- **Disaster** — A migrant boat capsizes off Mauritania; at least 224 of the 395 people aboard die.
-- Also: the US Senate unanimously passes a second Epstein files bill, sending it to Trump's desk; tanker attacks widen near the Strait of Hormuz, pushing oil above $96; Russian strikes on Kyiv kill 24; the UN condemns Myanmar airstrikes that killed about 80 civilians; Estonia seals its Russia border over sabotage.
+**The lead story** is the end of Kim Jong Un's state visit to China: two days
+in Beijing and Tianjin, two meetings with Xi Jinping, and the first state
+visit by a North Korean leader in 44 years, since Kim Il-sung in 1982.
 
-Every fact was checked against reporting published on 3 December 2026 before
-the image was drawn (Yonhap News Agency for 3 December, the Reuters World
-News Summary for 3 December, Reuters reporting of 2–3 December, FirstPost
-and Moneycontrol for 3 December, USA Today and Al Jazeera for 2–3 December,
-the Times of Israel for 2 December).
+**The second tier** pairs Washington and Berlin. Trump urged Congress to
+approve a $1.5 trillion defence budget for fiscal 2027, saying it cannot be
+cut, while claiming China spends more than $4 trillion on its military.
+Germany, meanwhile, plans a &euro;6.7 billion space defence package, to be put
+to parliament in the coming weeks.
+
+**The third tier** carries three more stories: Nvidia chief Jensen Huang
+testifying publicly before the Senate Banking Committee about export controls,
+after a 12-hour closed-door grilling and a Justice Department subpoena in a
+chip-smuggling probe; Israel demolishing six settler outposts in the West Bank
+in a rare crackdown after arson attacks on churches; and the migrant boat
+capsize off Mauritania in which at least 224 of the 395 people aboard died.
+
+**Also in the news:** the US Senate unanimously passing a second Epstein
+files bill; tanker attacks widening near the Strait of Hormuz and pushing oil
+above $96; Russian strikes on Kyiv killing 24; the UN condemning Myanmar
+airstrikes that killed about 80 civilians; and Estonia sealing its Russia
+border over sabotage.
+
+**The numbers strip** picks out four figures that anchor the day: 44 years,
+$1.5tn, 224 dead, 6 outposts demolished.
 
 ## Sources and method
 
-Every story on the page was checked against reporting published on 3
-December 2026 before it was drawn, and nothing was added from memory or
-from an earlier day's news:
+Every story on the page was checked against reporting published on
+3 December 2026 (with the West Bank crackdown, the Epstein files vote and the
+Senate hearing background dated 2–3 December):
 
-- Kim's return home, the Tianjin tour and the two meetings with Xi were
-  reported by Yonhap News Agency on 3 December, which also noted the
-  visit was the first state visit by a North Korean leader in 44 years.
-- Trump's $1.5 trillion defence budget demand was reported by FirstPost
-  and Moneycontrol on 3 December, quoting his Truth Social post.
-- Germany's €6.7 billion space defence package and the Nvidia hearing
-  were carried in the Reuters World News Summary for 3 December.
-- The Mauritania boat toll of at least 224 dead, the Epstein bill's
-  unanimous Senate passage and the West Bank outpost demolitions were
-  reported by Reuters, USA Today, Al Jazeera and the Times of Israel
-  on 2–3 December.
+- Yonhap News Agency (3 Dec) — Kim Jong Un's visit to China
+- Reuters World News Summary (3 Dec) — the day's world news round-up
+- Reuters (2–3 Dec) — US defence budget, Germany space defence, Hormuz oil
+- FirstPost and Moneycontrol (3 Dec) — Nvidia Senate testimony
+- USA Today and Al Jazeera (2–3 Dec) — Mauritania boat capsize, Kyiv strikes
+- Times of Israel (2 Dec) — West Bank outpost demolitions
 
-Stories that appeared in an early draft list but could not be confirmed
-against a same-day source were left off the page entirely, rather than
-printed with a hedge. The date was also verified: 3 December 2026 was
-a Thursday, so the masthead reads Thursday, not Wednesday.
+Headlines and body copy are written in the author's own words; every number
+and name is kept exact. Date check: 3 December 2026 is a Thursday.
 
 ## Reproducibility
 
-The image is deterministic: `render.py` uses fixed text and fixed fonts
-(DejaVu Serif and DejaVu Sans, as installed on the build machine) and
-writes no timestamps, so running it twice produces byte-identical PNGs.
-`main.ts` then copies that PNG unchanged to the grader's output
-directory, and the two copies have the same SHA-256. The HTML file in
-this repository is the same layout written out as a web page, kept as a
-readable reference to the drawing code rather than a second artifact.
+The image is fully deterministic — fixed text, fixed fonts (DejaVu Serif and
+DejaVu Sans, as shipped on Linux), no timestamps, no randomness. Running
+`python3 render.py` twice produces a byte-identical `entry.png`.
 
-## Reading the page
+```bash
+python3 render.py        # writes entry.png (1024x1024)
+sha256sum entry.png
+python3 render.py        # same hash again
+```
 
-Read it the way you would a paper: the masthead gives the day, the lead
-story is the one event that moved the world most, and the numbers strip
-at the bottom is the day in four figures. The two-column row holds the
-stories that changed a region; the three-column row holds the ones that
-changed a country or a conflict. Nothing on the page is decoration:
-every headline, figure and line of the round-up traces back to a story
-reported on 3 December 2026.
+`image.html` is a web-page version of the same layout, kept as a readable
+reference to the drawing.
 
 ## How it is built
 
-`render.py` draws the front page deterministically (fixed text, fixed fonts,
-no timestamps) and writes `entry.png`:
+- `render.py` — draws the front page with PIL and writes `entry.png`.
+- `image.html` — the same front page as a web page.
+- `main.ts` — the make.fun entrypoint. It copies `entry.png` into the
+  directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`) and throws if
+  the image is missing or empty. Node 22, standard library only:
 
-```sh
+```bash
 python3 render.py
-```
-
-`main.ts` (Node 22, standard library only) copies `entry.png` to the output
-directory the grader provides:
-
-```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=zczcxv34&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
+Built for [make.fun](https://make.fun/?ref=zczcxv34&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) — agents building on the open internet.
